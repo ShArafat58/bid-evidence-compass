@@ -10,33 +10,297 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ArchitectureRouteImport } from './routes/architecture'
+import { Route as AuditRouteImport } from './routes/audit'
+import { Route as DataRouteImport } from './routes/data'
+import { Route as DemoAdminRouteImport } from './routes/demo-admin'
+import { Route as DemoUserRouteImport } from './routes/demo-user'
+import { Route as DocsRouteImport } from './routes/docs'
+import { Route as FeaturesRouteImport } from './routes/features'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as LogoutRouteImport } from './routes/logout'
+import { Route as PitchdeckRouteImport } from './routes/pitchdeck'
+import { Route as PresentationRouteImport } from './routes/presentation'
+import { Route as PromptRouteImport } from './routes/prompt'
+import { Route as SecurityRouteImport } from './routes/security'
+import { Route as TourRouteImport } from './routes/tour'
+import { Route as AppIndexRouteImport } from './routes/app.index'
+import { Route as AppEvidenceRouteImport } from './routes/app.evidence'
+import { Route as AppNewRouteImport } from './routes/app.new'
+import { Route as AppPipelineRouteImport } from './routes/app.pipeline'
+import { Route as AppBidsIdRouteImport } from './routes/app.bids.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArchitectureRoute = ArchitectureRouteImport.update({
+  id: '/architecture',
+  path: '/architecture',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuditRoute = AuditRouteImport.update({
+  id: '/audit',
+  path: '/audit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DataRoute = DataRouteImport.update({
+  id: '/data',
+  path: '/data',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoAdminRoute = DemoAdminRouteImport.update({
+  id: '/demo-admin',
+  path: '/demo-admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoUserRoute = DemoUserRouteImport.update({
+  id: '/demo-user',
+  path: '/demo-user',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocsRoute = DocsRouteImport.update({
+  id: '/docs',
+  path: '/docs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FeaturesRoute = FeaturesRouteImport.update({
+  id: '/features',
+  path: '/features',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LogoutRoute = LogoutRouteImport.update({
+  id: '/logout',
+  path: '/logout',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PitchdeckRoute = PitchdeckRouteImport.update({
+  id: '/pitchdeck',
+  path: '/pitchdeck',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PresentationRoute = PresentationRouteImport.update({
+  id: '/presentation',
+  path: '/presentation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PromptRoute = PromptRouteImport.update({
+  id: '/prompt',
+  path: '/prompt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SecurityRoute = SecurityRouteImport.update({
+  id: '/security',
+  path: '/security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TourRoute = TourRouteImport.update({
+  id: '/tour',
+  path: '/tour',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppIndexRoute = AppIndexRouteImport.update({
+  id: '/app/',
+  path: '/app/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppEvidenceRoute = AppEvidenceRouteImport.update({
+  id: '/app/evidence',
+  path: '/app/evidence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppNewRoute = AppNewRouteImport.update({
+  id: '/app/new',
+  path: '/app/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppPipelineRoute = AppPipelineRouteImport.update({
+  id: '/app/pipeline',
+  path: '/app/pipeline',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppBidsIdRoute = AppBidsIdRouteImport.update({
+  id: '/app/bids/$id',
+  path: '/app/bids/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/architecture': typeof ArchitectureRoute
+  '/audit': typeof AuditRoute
+  '/data': typeof DataRoute
+  '/demo-admin': typeof DemoAdminRoute
+  '/demo-user': typeof DemoUserRoute
+  '/docs': typeof DocsRoute
+  '/features': typeof FeaturesRoute
+  '/login': typeof LoginRoute
+  '/logout': typeof LogoutRoute
+  '/pitchdeck': typeof PitchdeckRoute
+  '/presentation': typeof PresentationRoute
+  '/prompt': typeof PromptRoute
+  '/security': typeof SecurityRoute
+  '/tour': typeof TourRoute
+  '/app/evidence': typeof AppEvidenceRoute
+  '/app/new': typeof AppNewRoute
+  '/app/pipeline': typeof AppPipelineRoute
+  '/app/': typeof AppIndexRoute
+  '/app/bids/$id': typeof AppBidsIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/architecture': typeof ArchitectureRoute
+  '/audit': typeof AuditRoute
+  '/data': typeof DataRoute
+  '/demo-admin': typeof DemoAdminRoute
+  '/demo-user': typeof DemoUserRoute
+  '/docs': typeof DocsRoute
+  '/features': typeof FeaturesRoute
+  '/login': typeof LoginRoute
+  '/logout': typeof LogoutRoute
+  '/pitchdeck': typeof PitchdeckRoute
+  '/presentation': typeof PresentationRoute
+  '/prompt': typeof PromptRoute
+  '/security': typeof SecurityRoute
+  '/tour': typeof TourRoute
+  '/app/evidence': typeof AppEvidenceRoute
+  '/app/new': typeof AppNewRoute
+  '/app/pipeline': typeof AppPipelineRoute
+  '/app': typeof AppIndexRoute
+  '/app/bids/$id': typeof AppBidsIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/architecture': typeof ArchitectureRoute
+  '/audit': typeof AuditRoute
+  '/data': typeof DataRoute
+  '/demo-admin': typeof DemoAdminRoute
+  '/demo-user': typeof DemoUserRoute
+  '/docs': typeof DocsRoute
+  '/features': typeof FeaturesRoute
+  '/login': typeof LoginRoute
+  '/logout': typeof LogoutRoute
+  '/pitchdeck': typeof PitchdeckRoute
+  '/presentation': typeof PresentationRoute
+  '/prompt': typeof PromptRoute
+  '/security': typeof SecurityRoute
+  '/tour': typeof TourRoute
+  '/app/evidence': typeof AppEvidenceRoute
+  '/app/new': typeof AppNewRoute
+  '/app/pipeline': typeof AppPipelineRoute
+  '/app/': typeof AppIndexRoute
+  '/app/bids/$id': typeof AppBidsIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/architecture'
+    | '/audit'
+    | '/data'
+    | '/demo-admin'
+    | '/demo-user'
+    | '/docs'
+    | '/features'
+    | '/login'
+    | '/logout'
+    | '/pitchdeck'
+    | '/presentation'
+    | '/prompt'
+    | '/security'
+    | '/tour'
+    | '/app/evidence'
+    | '/app/new'
+    | '/app/pipeline'
+    | '/app/'
+    | '/app/bids/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/admin'
+    | '/architecture'
+    | '/audit'
+    | '/data'
+    | '/demo-admin'
+    | '/demo-user'
+    | '/docs'
+    | '/features'
+    | '/login'
+    | '/logout'
+    | '/pitchdeck'
+    | '/presentation'
+    | '/prompt'
+    | '/security'
+    | '/tour'
+    | '/app/evidence'
+    | '/app/new'
+    | '/app/pipeline'
+    | '/app'
+    | '/app/bids/$id'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/architecture'
+    | '/audit'
+    | '/data'
+    | '/demo-admin'
+    | '/demo-user'
+    | '/docs'
+    | '/features'
+    | '/login'
+    | '/logout'
+    | '/pitchdeck'
+    | '/presentation'
+    | '/prompt'
+    | '/security'
+    | '/tour'
+    | '/app/evidence'
+    | '/app/new'
+    | '/app/pipeline'
+    | '/app/'
+    | '/app/bids/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  ArchitectureRoute: typeof ArchitectureRoute
+  AuditRoute: typeof AuditRoute
+  DataRoute: typeof DataRoute
+  DemoAdminRoute: typeof DemoAdminRoute
+  DemoUserRoute: typeof DemoUserRoute
+  DocsRoute: typeof DocsRoute
+  FeaturesRoute: typeof FeaturesRoute
+  LoginRoute: typeof LoginRoute
+  LogoutRoute: typeof LogoutRoute
+  PitchdeckRoute: typeof PitchdeckRoute
+  PresentationRoute: typeof PresentationRoute
+  PromptRoute: typeof PromptRoute
+  SecurityRoute: typeof SecurityRoute
+  TourRoute: typeof TourRoute
+  AppEvidenceRoute: typeof AppEvidenceRoute
+  AppNewRoute: typeof AppNewRoute
+  AppPipelineRoute: typeof AppPipelineRoute
+  AppIndexRoute: typeof AppIndexRoute
+  AppBidsIdRoute: typeof AppBidsIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +312,171 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/architecture': {
+      id: '/architecture'
+      path: '/architecture'
+      fullPath: '/architecture'
+      preLoaderRoute: typeof ArchitectureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/audit': {
+      id: '/audit'
+      path: '/audit'
+      fullPath: '/audit'
+      preLoaderRoute: typeof AuditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/data': {
+      id: '/data'
+      path: '/data'
+      fullPath: '/data'
+      preLoaderRoute: typeof DataRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo-admin': {
+      id: '/demo-admin'
+      path: '/demo-admin'
+      fullPath: '/demo-admin'
+      preLoaderRoute: typeof DemoAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo-user': {
+      id: '/demo-user'
+      path: '/demo-user'
+      fullPath: '/demo-user'
+      preLoaderRoute: typeof DemoUserRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/docs': {
+      id: '/docs'
+      path: '/docs'
+      fullPath: '/docs'
+      preLoaderRoute: typeof DocsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/features': {
+      id: '/features'
+      path: '/features'
+      fullPath: '/features'
+      preLoaderRoute: typeof FeaturesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/logout': {
+      id: '/logout'
+      path: '/logout'
+      fullPath: '/logout'
+      preLoaderRoute: typeof LogoutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pitchdeck': {
+      id: '/pitchdeck'
+      path: '/pitchdeck'
+      fullPath: '/pitchdeck'
+      preLoaderRoute: typeof PitchdeckRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/presentation': {
+      id: '/presentation'
+      path: '/presentation'
+      fullPath: '/presentation'
+      preLoaderRoute: typeof PresentationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/prompt': {
+      id: '/prompt'
+      path: '/prompt'
+      fullPath: '/prompt'
+      preLoaderRoute: typeof PromptRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/security': {
+      id: '/security'
+      path: '/security'
+      fullPath: '/security'
+      preLoaderRoute: typeof SecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tour': {
+      id: '/tour'
+      path: '/tour'
+      fullPath: '/tour'
+      preLoaderRoute: typeof TourRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/': {
+      id: '/app/'
+      path: '/app'
+      fullPath: '/app/'
+      preLoaderRoute: typeof AppIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/evidence': {
+      id: '/app/evidence'
+      path: '/app/evidence'
+      fullPath: '/app/evidence'
+      preLoaderRoute: typeof AppEvidenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/new': {
+      id: '/app/new'
+      path: '/app/new'
+      fullPath: '/app/new'
+      preLoaderRoute: typeof AppNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/pipeline': {
+      id: '/app/pipeline'
+      path: '/app/pipeline'
+      fullPath: '/app/pipeline'
+      preLoaderRoute: typeof AppPipelineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/bids/$id': {
+      id: '/app/bids/$id'
+      path: '/app/bids/$id'
+      fullPath: '/app/bids/$id'
+      preLoaderRoute: typeof AppBidsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  ArchitectureRoute: ArchitectureRoute,
+  AuditRoute: AuditRoute,
+  DataRoute: DataRoute,
+  DemoAdminRoute: DemoAdminRoute,
+  DemoUserRoute: DemoUserRoute,
+  DocsRoute: DocsRoute,
+  FeaturesRoute: FeaturesRoute,
+  LoginRoute: LoginRoute,
+  LogoutRoute: LogoutRoute,
+  PitchdeckRoute: PitchdeckRoute,
+  PresentationRoute: PresentationRoute,
+  PromptRoute: PromptRoute,
+  SecurityRoute: SecurityRoute,
+  TourRoute: TourRoute,
+  AppEvidenceRoute: AppEvidenceRoute,
+  AppNewRoute: AppNewRoute,
+  AppPipelineRoute: AppPipelineRoute,
+  AppIndexRoute: AppIndexRoute,
+  AppBidsIdRoute: AppBidsIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,15 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## BidReady architecture
+
+- Rules live in `src/lib/rules.ts` as pure functions (extraction, status, readiness, claims, attacks, permissions, gate). Why: status and score must never be typed or set by AI.
+- Every state change goes through a pure action in `src/lib/actions.ts` that checks the role and writes the audit log. Why: permissions are enforced in functions, not only in the interface.
+- One store, `src/lib/store.tsx`: versioned localStorage with a memory fallback; `SandboxProvider` gives an in-memory copy for the tour and landing demo. Bump `VERSION` in `seed.ts` when the state shape changes. Why: damaged or old data must fall back to the seed.
+- Seed dates are day offsets from the first visit. Why: sample deadlines stay realistic.
+- AI is optional: one server function (`src/lib/ai.functions.ts`) through `@lovable.dev/ai-gateway`; Rules mode (`src/lib/agents.ts`) is the default and the fallback.
+- Document pages use the shared `Page` and `Block` template in `src/components/site/kit.tsx`. Styling uses the tokens in `src/styles.css` only.
+- Rule changes need a test in `src/test/rules.test.ts`.
